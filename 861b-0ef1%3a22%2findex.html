@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>DJ Lucas Quintana | Press Kit</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial, Helvetica, sans-serif;
+color:white;
+text-align:center;
+overflow-x:hidden;
+background:black;
+}
+
+/* VIDEO FONDO */
+
+#bgvideo{
+position:fixed;
+right:0;
+bottom:0;
+min-width:100%;
+min-height:100%;
+z-index:-2;
+object-fit:cover;
+filter:brightness(0.4);
+}
+
+/* CAPA OSCURA */
+
+.overlay{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:linear-gradient(180deg,rgba(0,0,0,0.4),rgba(0,0,0,0.9));
+z-index:-1;
+}
+
+/* LOGO */
+
+.logo{
+width:220px;
+margin-top:40px;
+animation:glow 3s infinite alternate;
+}
+
+@keyframes glow{
+from{filter:drop-shadow(0 0 10px cyan)}
+to{filter:drop-shadow(0 0 40px magenta)}
+}
+
+/* FOTO DJ */
+
+.dj{
+width:280px;
+margin-top:25px;
+border-radius:20px;
+box-shadow:0 0 60px cyan;
+}
+
+/* TITULO */
+
+h1{
+font-size:48px;
+letter-spacing:4px;
+text-shadow:0 0 30px cyan;
+}
+
+/* BIO */
+
+.bio{
+max-width:850px;
+margin:auto;
+padding:20px;
+font-size:19px;
+line-height:1.6;
+color:#ddd;
+}
+
+/* GENEROS */
+
+.genre{
+display:inline-block;
+margin:8px;
+padding:10px 18px;
+border-radius:25px;
+border:1px solid cyan;
+background:#111;
+}
+
+/* BOTONES */
+
+.btn{
+display:inline-block;
+margin:12px;
+padding:14px 30px;
+border-radius:40px;
+text-decoration:none;
+color:white;
+font-weight:bold;
+background:linear-gradient(45deg,#ff00ff,#00ffff);
+box-shadow:0 0 25px cyan;
+}
+
+/* PLAYER */
+
+.player{
+margin-top:40px;
+}
+
+audio{
+width:80%;
+max-width:500px;
+}
+
+</style>
+</head>
+
+<body>
+
+<video autoplay muted loop id="bgvideo">
+<source src="festival.mp4" type="video/mp4">
+</video>
+
+<div class="overlay"></div>
+
+<img src="logo.png" class="logo">
+
+<div>
+<img src="dj.jpg" class="dj">
+</div>
+
+<h1>DJ LUCAS QUINTANA</h1>
+
+<div class="bio">
+
+DJ Lucas Quintana es un DJ de formato abierto especializado en crear sets dinámicos que mezclan múltiples géneros musicales.  
+Se destaca por sets energéticos y mashups en vivo.
+
+Ha tocado en eventos privados, boliches y festivales generando un clima único en cada show.
+
+</div>
+
+<div>
+
+<span class="genre">Electrónica</span>
+<span class="genre">Reggaeton</span>
+<span class="genre">Cachengue</span>
+<span class="genre">Regionales</span>
+<span class="genre">Sertanejo</span>
+<span class="genre">Cuarteto</span>
+<span class="genre">Funky</span>
+<span class="genre">RKT</span>
+<span class="genre">Mashups</span>
+
+</div>
+
+<div class="player">
+
+<h2>SET PROMO</h2>
+
+<audio controls>
+<source src="setdj.mp3" type="audio/mp3">
+</audio>
+
+</div>
+
+<div>
+
+<a class="btn" href="https://instagram.com/djlucasquintana">Instagram</a>
+
+<a class="btn" href="https://wa.me/543754413824">WhatsApp</a>
+
+</div>
+
+</body>
+</html>
